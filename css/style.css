@@ -6,3 +6,63 @@ body {
   max-width: 1040px;
   margin: 0 auto;
 }
+
+.footer-right h2 {
+  color: #254be4;
+}
+
+.footer {
+  font-family: Vazir;
+  width: 95%;
+  margin: 30px auto;
+  padding: 85px 5% 55px;
+  background-color: #f3f7ff;
+  border-radius: 50px;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+footer .container {
+  font-family: Vazir;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  gap: 50px;
+}
+
+.footer-right {
+  font-family: Vazir;
+  width: 27%;
+}
+
+.address {
+  font-family: Vazir;
+  width: 36%;
+}
+
+.footer-left {
+  font-family: Vazir;
+  width: 25%;
+  text-align: center;
+}
+
+.footer-left img {
+  margin-top: 50px;
+}
+
+.footer-left a {
+  margin: 10px;
+  gap: 50px;
+}
+
+.footer-bottom {
+  font-family: Vazir;
+  width: 100%;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer-bottom a {
+  color: #254be4;
+}
